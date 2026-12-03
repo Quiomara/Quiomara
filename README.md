@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF8FAB&height=200&section=header&text=🌸%20Hola,%20soy%20Quim&fontSize=44&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Desarrolladora%20de%20Software&descSize=18&descAlignY=60" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF8FAB&height=200&section=header&text=🌸%20Hola,%20soy%20Quim&fontSize=44&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Desarrolladora%20de%20Software&descSize=18&descAlignY=60" alt=""/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3500&pause=1000&color=FF8FAB&center=true&vCenter=true&width=600&lines=Explorando+RAG+%F0%9F%A7%A0;Construyendo+con+MCP+%F0%9F%94%8C;Automatizando+todo+lo+posible+%E2%9A%99%EF%B8%8F;C%C3%B3digo+con+estilo+sakura+%F0%9F%8C%B8" alt=""/>
 
@@ -53,6 +53,6 @@ Sistema de gestión de **solicitudes de préstamo y devolución de herramientas*
 
 💗 *Gracias por visitar mi perfil* 💗
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=FF8FAB&height=120&section=footer" alt=""/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF8FAB&height=120&section=footer" alt=""/>
 
 </div>
