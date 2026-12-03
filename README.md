@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=FF8FAB&height=200&section=header&text=🌸%20Hola,%20soy%20Quim&fontSize=44&fontColor=ffffff&fontAlign=50&fontAlignY=38&desc=Desarrolladora%20de%20Software&descSize=18&descAlignY=60" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3500&pause=1000&color=FF8FAB&center=true&vCenter=true&width=600&lines=Explorando+RAG+%F0%9F%A7%A0;Construyendo+con+MCP+%F0%9F%94%8C;Automatizando+todo+lo+posible+%E2%9A%99%EF%B8%8F;Aprendiendo+ingl%C3%A9s+poco+a+poco+%F0%9F%87%AC%F0%9F%87%A7;C%C3%B3digo+con+estilo+sakura+%F0%9F%8C%B8" alt=""/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3500&pause=1000&color=FF8FAB&center=true&vCenter=true&width=600&lines=Explorando+RAG+%F0%9F%A7%A0;Construyendo+con+MCP+%F0%9F%94%8C;Automatizando+todo+lo+posible+%E2%9A%99%EF%B8%8F;C%C3%B3digo+con+estilo+sakura+%F0%9F%8C%B8" alt=""/>
 
 <br/>
 
@@ -18,8 +18,7 @@
 - 🎀 Soy **Quiomara (Quim)**, desarrolladora de software con ojo para los detalles bonitos.
 - 🧠 Actualmente explorando **RAG**, **MCP** y **automatizaciones**.
 - 🤝 Trabajo con metodologías ágiles (**SCRUM**).
-- 🇬🇧 Aprendiendo inglés: *work in progress* ✨
-- 🎮 Me encantan el **anime**, los **videojuegos**, la **música** y los **libros**.
+- 🎮 Me encantan el **anime**, la **música** y los **libros**.
 - 💌 Escríbeme a quiomaraos@gmail.com
 
 ---
